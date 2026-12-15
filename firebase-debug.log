@@ -1,0 +1,127 @@
+[debug] [2026-11-16T17:59:21.900Z] ----------------------------------------------------------------------
+[debug] [2026-11-16T17:59:21.910Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Selvi\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-11-16T17:59:21.910Z] CLI Version:   15.30.2
+[debug] [2026-11-16T17:59:21.911Z] Platform:      win32
+[debug] [2026-11-16T17:59:21.911Z] Node Version:  v24.16.0
+[debug] [2026-11-16T17:59:21.911Z] Detected Agent: antigravity
+[debug] [2026-11-16T17:59:21.911Z] Time:          Mon Nov 16 2026 23:29:21 GMT+0530 (India Standard Time)
+[debug] [2026-11-16T17:59:21.911Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-11-16T17:59:27.625Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-11-16T17:59:27.627Z] > authorizing via signed-in user (balaselvi0927@gmail.com)
+[debug] [2026-11-16T17:59:27.628Z] [iam] checking project thangaselvi-portfolio for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-11-16T17:59:27.746Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:27.747Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:27.752Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/thangaselvi-portfolio:testIamPermissions [none]
+[debug] [2026-11-16T17:59:27.754Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/thangaselvi-portfolio:testIamPermissions  x-goog-user-project=thangaselvi-portfolio
+[debug] [2026-11-16T17:59:27.754Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/thangaselvi-portfolio:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-11-16T17:59:31.227Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/thangaselvi-portfolio:testIamPermissions 200
+[debug] [2026-11-16T17:59:31.228Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/thangaselvi-portfolio:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-11-16T17:59:31.233Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:31.234Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:31.236Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/thangaselvi-portfolio [none]
+[debug] [2026-11-16T17:59:32.689Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/thangaselvi-portfolio 200
+[debug] [2026-11-16T17:59:32.690Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/thangaselvi-portfolio {"projectId":"thangaselvi-portfolio","projectNumber":"178876686632","displayName":"thangaselvi-portfolio","name":"projects/thangaselvi-portfolio","resources":{"hostingSite":"thangaselvi-portfolio"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_a702ab3a-5b40-43db-adfb-e60080ee760e"}
+[info] 
+[info] === Deploying to 'thangaselvi-portfolio'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-11-16T17:59:32.702Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:32.703Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:32.703Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/thangaselvi-portfolio/sites/thangaselvi-portfolio [none]
+[debug] [2026-11-16T17:59:42.006Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/thangaselvi-portfolio/sites/thangaselvi-portfolio 200
+[debug] [2026-11-16T17:59:42.007Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/thangaselvi-portfolio/sites/thangaselvi-portfolio {"name":"projects/thangaselvi-portfolio/sites/thangaselvi-portfolio","defaultUrl":"https://thangaselvi-portfolio.web.app","appId":"1:178876686632:web:52ce99dc36962ef670701d","type":"DEFAULT_SITE"}
+[debug] [2026-11-16T17:59:42.024Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:42.024Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:42.031Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions [none]
+[debug] [2026-11-16T17:59:42.032Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-11-16T17:59:48.739Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions 200
+[debug] [2026-11-16T17:59:48.740Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions {"name":"projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[thangaselvi-portfolio]: beginning deploy... 
+[info] i  hosting[thangaselvi-portfolio]: found 8 files in . 
+[debug] [2026-11-16T17:59:48.755Z] [hosting] uploading with 200 concurrency
+[debug] [2026-11-16T17:59:48.765Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:48.766Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:48.767Z] [hosting] hash cache [] stored for 8 files
+[debug] [2026-11-16T17:59:48.767Z] [hosting][hash queue][FINAL] {"max":9,"min":0,"avg":3.25,"active":0,"complete":8,"success":8,"errored":0,"retried":0,"total":8,"elapsed":11}
+[debug] [2026-11-16T17:59:48.768Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f:populateFiles [none]
+[debug] [2026-11-16T17:59:48.768Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f:populateFiles {"files":{"/assets/js/main.js":"06910a5bf070cf5aa856bd1b9da562b402e62a87b4d337190f46a292ea6fcf68","/assets/images/profile.jpg":"e1059588e12a8dc0565b7fb8f897fa73a3dc758c10d76325bb52a36ab249ddcd","/assets/css/style.css":"2b50480009bd973661f7fdce4b3668ef0f87665675bd09e9bcdac3e52657ffbb","/assets/images/favicon.png":"1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8","/favicon.png":"1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8","/favicon.ico":"a3a9e527d4ce71572b29e1a41cebea7bdb6c22ef91b80dacb17dfe5898eaf72d","/assets/resume/resume.html":"b0be93747a11103f651c811deecf9a9ff854cf4622c8184fd562183223186faf","/index.html":"7c9009859f88ce7e9ddafb1d7d7e485572e6c8f681e732b9eed5103aa77c725c"}}
+[debug] [2026-11-16T17:59:50.565Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f:populateFiles 200
+[debug] [2026-11-16T17:59:50.565Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f:populateFiles {"uploadRequiredHashes":["7c9009859f88ce7e9ddafb1d7d7e485572e6c8f681e732b9eed5103aa77c725c","1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8","a3a9e527d4ce71572b29e1a41cebea7bdb6c22ef91b80dacb17dfe5898eaf72d","b0be93747a11103f651c811deecf9a9ff854cf4622c8184fd562183223186faf"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files"}
+[debug] [2026-11-16T17:59:50.566Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.566Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.567Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.567Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.567Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.567Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.568Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.568Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:50.568Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/7c9009859f88ce7e9ddafb1d7d7e485572e6c8f681e732b9eed5103aa77c725c [none]
+[debug] [2026-11-16T17:59:50.568Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/7c9009859f88ce7e9ddafb1d7d7e485572e6c8f681e732b9eed5103aa77c725c [stream]
+[debug] [2026-11-16T17:59:50.570Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8 [none]
+[debug] [2026-11-16T17:59:50.570Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8 [stream]
+[debug] [2026-11-16T17:59:50.571Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/a3a9e527d4ce71572b29e1a41cebea7bdb6c22ef91b80dacb17dfe5898eaf72d [none]
+[debug] [2026-11-16T17:59:50.571Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/a3a9e527d4ce71572b29e1a41cebea7bdb6c22ef91b80dacb17dfe5898eaf72d [stream]
+[debug] [2026-11-16T17:59:50.572Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/b0be93747a11103f651c811deecf9a9ff854cf4622c8184fd562183223186faf [none]
+[debug] [2026-11-16T17:59:50.572Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/b0be93747a11103f651c811deecf9a9ff854cf4622c8184fd562183223186faf [stream]
+[debug] [2026-11-16T17:59:50.577Z] [hosting][populate queue][FINAL] {"max":1803,"min":1803,"avg":1803,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":1812}
+[debug] [2026-11-16T17:59:50.577Z] [hosting] uploads queued: 4
+[info] i  hosting: uploading new files [0/4] (0%) 
+[info] i  hosting: uploading new files [0/4] (0%) 
+[info] i  hosting: uploading new files [0/4] (0%) 
+[debug] [2026-11-16T17:59:55.794Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/a3a9e527d4ce71572b29e1a41cebea7bdb6c22ef91b80dacb17dfe5898eaf72d 200
+[debug] [2026-11-16T17:59:55.795Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/a3a9e527d4ce71572b29e1a41cebea7bdb6c22ef91b80dacb17dfe5898eaf72d [stream]
+[debug] [2026-11-16T17:59:55.879Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8 200
+[debug] [2026-11-16T17:59:55.879Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/1a9f43228b47236510b8e87a2bf84bc3d2263e0f326c64595568df4e9144e6e8 [stream]
+[debug] [2026-11-16T17:59:55.898Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/b0be93747a11103f651c811deecf9a9ff854cf4622c8184fd562183223186faf 200
+[debug] [2026-11-16T17:59:55.899Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/b0be93747a11103f651c811deecf9a9ff854cf4622c8184fd562183223186faf [stream]
+[debug] [2026-11-16T17:59:55.936Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/7c9009859f88ce7e9ddafb1d7d7e485572e6c8f681e732b9eed5103aa77c725c 200
+[debug] [2026-11-16T17:59:55.937Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/thangaselvi-portfolio/versions/578e90415428c46f/files/7c9009859f88ce7e9ddafb1d7d7e485572e6c8f681e732b9eed5103aa77c725c [stream]
+[debug] [2026-11-16T17:59:55.937Z] [hosting][upload queue][FINAL] {"max":5372,"min":5228,"avg":5311.25,"active":0,"complete":4,"success":4,"errored":0,"retried":0,"total":4,"elapsed":5372}
+[info] i  hosting: upload complete 
+[info] +  hosting[thangaselvi-portfolio]: file upload complete 
+[debug] [2026-11-16T17:59:55.938Z] [hosting] deploy completed after 7196ms
+[debug] [2026-11-16T17:59:55.938Z] [
+  {
+    "config": {
+      "site": "thangaselvi-portfolio",
+      "public": ".",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "cleanUrls": true
+    },
+    "version": "projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f"
+  }
+]
+[info] i  hosting[thangaselvi-portfolio]: finalizing version... 
+[debug] [2026-11-16T17:59:55.941Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:55.941Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:55.941Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions/578e90415428c46f updateMask=status%2Cconfig
+[debug] [2026-11-16T17:59:55.941Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions/578e90415428c46f {"status":"FINALIZED","config":{"cleanUrls":true}}
+[debug] [2026-11-16T17:59:57.389Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions/578e90415428c46f 200
+[debug] [2026-11-16T17:59:57.390Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/versions/578e90415428c46f {"name":"projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f","status":"FINALIZED","config":{"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-11-16T17:59:43.177496Z","createUser":{"email":"balaselvi0927@gmail.com"},"finalizeTime":"2026-11-16T17:59:52.756576Z","finalizeUser":{"email":"balaselvi0927@gmail.com"}}
+[debug] [2026-11-16T17:59:57.390Z] [hosting] finalized version for thangaselvi-portfolio:[object Object]
+[info] +  hosting[thangaselvi-portfolio]: version finalized 
+[info] i  hosting[thangaselvi-portfolio]: releasing new version... 
+[debug] [2026-11-16T17:59:57.391Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:57.391Z] Checked if tokens are valid: true, expires at: 1794854454697
+[debug] [2026-11-16T17:59:57.391Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/channels/live/releases versionName=projects%2F178876686632%2Fsites%2Fthangaselvi-portfolio%2Fversions%2F578e90415428c46f
+[debug] [2026-11-16T17:59:57.391Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/channels/live/releases {}
+[debug] [2026-11-16T18:00:00.961Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/channels/live/releases 200
+[debug] [2026-11-16T18:00:00.961Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/thangaselvi-portfolio/channels/live/releases {"name":"projects/178876686632/sites/thangaselvi-portfolio/channels/live/releases/1794851995557000","version":{"name":"projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f","status":"FINALIZED","config":{"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-11-16T17:59:43.177496Z","createUser":{"email":"balaselvi0927@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a-/ALV-UjWIDndb7rqesqFvGaD1HICNtE7aV-ga4tDGnJk7xfySXUUrI8ZCPvpN4KwBTKxfIDxPH08CsoI8zGtQJ6FSGu5yG7tjQROabZnPABBrireK16KDiFnmn0KJ-Wdj5Vdm8IWsxsVyAkNoE0rzwWKVfy1z6kQotXZAWNRhEvACv0L4rXA2jT0pdXGdu2Lam3j9ikLbs8lW7MN3AO5HXjvumsuR471IgS_MaH15CyKlBg10AYrC2C1OWgzSl15TzGDBxixmGaIgqOxurPJPveQmTeDTA-51CRSZtnO2JRZDrTSVcW_KZV3aEkXxE_Qrojh4LvGd5EdpO3fEHcY8WpomJsD9Ham7mo3cnFpsy2QTsenth-t9p-pzirV_fPS8y3uN3gu3tl6TWtf_nqf2mG1WstRndJTCieXta6mPxuMrpBWPmh0p5fYZ6k3uSbcFHM9JsW0-G7A1owx7QfrLTDkpJrdvI480_hgtopBRLplbbxiY686cOoyMmtw3gWHvFpdW4a3MTNWnOkGPa9R2DWjCMT3eO_X_yuKDtcyKDc6I6mybkgR9M9BJeqzTDkz-TLyDUBVGPL8nD1JHU59FU6e4Gdgvvh4aNrAzdoCB_SZRLhO2cogYJeNMqvvRNqa93WzR0RKDzH6cdNS7cN6rrwUOV1rPvA_9OHaEaE4oD8KhWCar04Ffffo2gUlCpqLmuwjDdmVObrk0eiIBEyzDqbS-XC13vMqpsOm3KCWqhlR1VW_MExtpSv3uT5Pj6ZiMssGA12ALkgIioEnL5fHubEOKul15ixJxAxANhef-dRLZo5CM5movmCkb7IXUy1RIOnROSh8XNsL9ibTVYi3N6LOa-fq3FQA2qcI1NcG1ro8lS95fV6qnlLQP3ihx_qL0_9BZDwTkNe1_fFf-MLxi3PN7tE18wH5HBpFYKffHEJsb8i6_qasonSYvORku8YlezWUAdI6e2vFlmF01O6VgCqislhg-4Tux83tOSa_RWBNhXbPJQZar07gSBcBB-BLgKctPccNfXmUJxlLAd1U7or26M8I5ldmdOMfKxf5RV_nkAEwUu_O-GG_zlu5dVPk"},"finalizeTime":"2026-11-16T17:59:52.756576Z","finalizeUser":{"email":"balaselvi0927@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a-/ALV-UjWIDndb7rqesqFvGaD1HICNtE7aV-ga4tDGnJk7xfySXUUrI8ZCPvpN4KwBTKxfIDxPH08CsoI8zGtQJ6FSGu5yG7tjQROabZnPABBrireK16KDiFnmn0KJ-Wdj5Vdm8IWsxsVyAkNoE0rzwWKVfy1z6kQotXZAWNRhEvACv0L4rXA2jT0pdXGdu2Lam3j9ikLbs8lW7MN3AO5HXjvumsuR471IgS_MaH15CyKlBg10AYrC2C1OWgzSl15TzGDBxixmGaIgqOxurPJPveQmTeDTA-51CRSZtnO2JRZDrTSVcW_KZV3aEkXxE_Qrojh4LvGd5EdpO3fEHcY8WpomJsD9Ham7mo3cnFpsy2QTsenth-t9p-pzirV_fPS8y3uN3gu3tl6TWtf_nqf2mG1WstRndJTCieXta6mPxuMrpBWPmh0p5fYZ6k3uSbcFHM9JsW0-G7A1owx7QfrLTDkpJrdvI480_hgtopBRLplbbxiY686cOoyMmtw3gWHvFpdW4a3MTNWnOkGPa9R2DWjCMT3eO_X_yuKDtcyKDc6I6mybkgR9M9BJeqzTDkz-TLyDUBVGPL8nD1JHU59FU6e4Gdgvvh4aNrAzdoCB_SZRLhO2cogYJeNMqvvRNqa93WzR0RKDzH6cdNS7cN6rrwUOV1rPvA_9OHaEaE4oD8KhWCar04Ffffo2gUlCpqLmuwjDdmVObrk0eiIBEyzDqbS-XC13vMqpsOm3KCWqhlR1VW_MExtpSv3uT5Pj6ZiMssGA12ALkgIioEnL5fHubEOKul15ixJxAxANhef-dRLZo5CM5movmCkb7IXUy1RIOnROSh8XNsL9ibTVYi3N6LOa-fq3FQA2qcI1NcG1ro8lS95fV6qnlLQP3ihx_qL0_9BZDwTkNe1_fFf-MLxi3PN7tE18wH5HBpFYKffHEJsb8i6_qasonSYvORku8YlezWUAdI6e2vFlmF01O6VgCqislhg-4Tux83tOSa_RWBNhXbPJQZar07gSBcBB-BLgKctPccNfXmUJxlLAd1U7or26M8I5ldmdOMfKxf5RV_nkAEwUu_O-GG_zlu5dVPk"}},"type":"DEPLOY","releaseTime":"2026-11-16T17:59:55.557Z","releaseUser":{"email":"balaselvi0927@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a-/ALV-UjWIDndb7rqesqFvGaD1HICNtE7aV-ga4tDGnJk7xfySXUUrI8ZCPvpN4KwBTKxfIDxPH08CsoI8zGtQJ6FSGu5yG7tjQROabZnPABBrireK16KDiFnmn0KJ-Wdj5Vdm8IWsxsVyAkNoE0rzwWKVfy1z6kQotXZAWNRhEvACv0L4rXA2jT0pdXGdu2Lam3j9ikLbs8lW7MN3AO5HXjvumsuR471IgS_MaH15CyKlBg10AYrC2C1OWgzSl15TzGDBxixmGaIgqOxurPJPveQmTeDTA-51CRSZtnO2JRZDrTSVcW_KZV3aEkXxE_Qrojh4LvGd5EdpO3fEHcY8WpomJsD9Ham7mo3cnFpsy2QTsenth-t9p-pzirV_fPS8y3uN3gu3tl6TWtf_nqf2mG1WstRndJTCieXta6mPxuMrpBWPmh0p5fYZ6k3uSbcFHM9JsW0-G7A1owx7QfrLTDkpJrdvI480_hgtopBRLplbbxiY686cOoyMmtw3gWHvFpdW4a3MTNWnOkGPa9R2DWjCMT3eO_X_yuKDtcyKDc6I6mybkgR9M9BJeqzTDkz-TLyDUBVGPL8nD1JHU59FU6e4Gdgvvh4aNrAzdoCB_SZRLhO2cogYJeNMqvvRNqa93WzR0RKDzH6cdNS7cN6rrwUOV1rPvA_9OHaEaE4oD8KhWCar04Ffffo2gUlCpqLmuwjDdmVObrk0eiIBEyzDqbS-XC13vMqpsOm3KCWqhlR1VW_MExtpSv3uT5Pj6ZiMssGA12ALkgIioEnL5fHubEOKul15ixJxAxANhef-dRLZo5CM5movmCkb7IXUy1RIOnROSh8XNsL9ibTVYi3N6LOa-fq3FQA2qcI1NcG1ro8lS95fV6qnlLQP3ihx_qL0_9BZDwTkNe1_fFf-MLxi3PN7tE18wH5HBpFYKffHEJsb8i6_qasonSYvORku8YlezWUAdI6e2vFlmF01O6VgCqislhg-4Tux83tOSa_RWBNhXbPJQZar07gSBcBB-BLgKctPccNfXmUJxlLAd1U7or26M8I5ldmdOMfKxf5RV_nkAEwUu_O-GG_zlu5dVPk"}}
+[debug] [2026-11-16T18:00:00.961Z] [hosting] release: {"name":"projects/178876686632/sites/thangaselvi-portfolio/channels/live/releases/1794851995557000","version":{"name":"projects/178876686632/sites/thangaselvi-portfolio/versions/578e90415428c46f","status":"FINALIZED","config":{"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-11-16T17:59:43.177496Z","createUser":{"email":"balaselvi0927@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a-/ALV-UjWIDndb7rqesqFvGaD1HICNtE7aV-ga4tDGnJk7xfySXUUrI8ZCPvpN4KwBTKxfIDxPH08CsoI8zGtQJ6FSGu5yG7tjQROabZnPABBrireK16KDiFnmn0KJ-Wdj5Vdm8IWsxsVyAkNoE0rzwWKVfy1z6kQotXZAWNRhEvACv0L4rXA2jT0pdXGdu2Lam3j9ikLbs8lW7MN3AO5HXjvumsuR471IgS_MaH15CyKlBg10AYrC2C1OWgzSl15TzGDBxixmGaIgqOxurPJPveQmTeDTA-51CRSZtnO2JRZDrTSVcW_KZV3aEkXxE_Qrojh4LvGd5EdpO3fEHcY8WpomJsD9Ham7mo3cnFpsy2QTsenth-t9p-pzirV_fPS8y3uN3gu3tl6TWtf_nqf2mG1WstRndJTCieXta6mPxuMrpBWPmh0p5fYZ6k3uSbcFHM9JsW0-G7A1owx7QfrLTDkpJrdvI480_hgtopBRLplbbxiY686cOoyMmtw3gWHvFpdW4a3MTNWnOkGPa9R2DWjCMT3eO_X_yuKDtcyKDc6I6mybkgR9M9BJeqzTDkz-TLyDUBVGPL8nD1JHU59FU6e4Gdgvvh4aNrAzdoCB_SZRLhO2cogYJeNMqvvRNqa93WzR0RKDzH6cdNS7cN6rrwUOV1rPvA_9OHaEaE4oD8KhWCar04Ffffo2gUlCpqLmuwjDdmVObrk0eiIBEyzDqbS-XC13vMqpsOm3KCWqhlR1VW_MExtpSv3uT5Pj6ZiMssGA12ALkgIioEnL5fHubEOKul15ixJxAxANhef-dRLZo5CM5movmCkb7IXUy1RIOnROSh8XNsL9ibTVYi3N6LOa-fq3FQA2qcI1NcG1ro8lS95fV6qnlLQP3ihx_qL0_9BZDwTkNe1_fFf-MLxi3PN7tE18wH5HBpFYKffHEJsb8i6_qasonSYvORku8YlezWUAdI6e2vFlmF01O6VgCqislhg-4Tux83tOSa_RWBNhXbPJQZar07gSBcBB-BLgKctPccNfXmUJxlLAd1U7or26M8I5ldmdOMfKxf5RV_nkAEwUu_O-GG_zlu5dVPk"},"finalizeTime":"2026-11-16T17:59:52.756576Z","finalizeUser":{"email":"balaselvi0927@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a-/ALV-UjWIDndb7rqesqFvGaD1HICNtE7aV-ga4tDGnJk7xfySXUUrI8ZCPvpN4KwBTKxfIDxPH08CsoI8zGtQJ6FSGu5yG7tjQROabZnPABBrireK16KDiFnmn0KJ-Wdj5Vdm8IWsxsVyAkNoE0rzwWKVfy1z6kQotXZAWNRhEvACv0L4rXA2jT0pdXGdu2Lam3j9ikLbs8lW7MN3AO5HXjvumsuR471IgS_MaH15CyKlBg10AYrC2C1OWgzSl15TzGDBxixmGaIgqOxurPJPveQmTeDTA-51CRSZtnO2JRZDrTSVcW_KZV3aEkXxE_Qrojh4LvGd5EdpO3fEHcY8WpomJsD9Ham7mo3cnFpsy2QTsenth-t9p-pzirV_fPS8y3uN3gu3tl6TWtf_nqf2mG1WstRndJTCieXta6mPxuMrpBWPmh0p5fYZ6k3uSbcFHM9JsW0-G7A1owx7QfrLTDkpJrdvI480_hgtopBRLplbbxiY686cOoyMmtw3gWHvFpdW4a3MTNWnOkGPa9R2DWjCMT3eO_X_yuKDtcyKDc6I6mybkgR9M9BJeqzTDkz-TLyDUBVGPL8nD1JHU59FU6e4Gdgvvh4aNrAzdoCB_SZRLhO2cogYJeNMqvvRNqa93WzR0RKDzH6cdNS7cN6rrwUOV1rPvA_9OHaEaE4oD8KhWCar04Ffffo2gUlCpqLmuwjDdmVObrk0eiIBEyzDqbS-XC13vMqpsOm3KCWqhlR1VW_MExtpSv3uT5Pj6ZiMssGA12ALkgIioEnL5fHubEOKul15ixJxAxANhef-dRLZo5CM5movmCkb7IXUy1RIOnROSh8XNsL9ibTVYi3N6LOa-fq3FQA2qcI1NcG1ro8lS95fV6qnlLQP3ihx_qL0_9BZDwTkNe1_fFf-MLxi3PN7tE18wH5HBpFYKffHEJsb8i6_qasonSYvORku8YlezWUAdI6e2vFlmF01O6VgCqislhg-4Tux83tOSa_RWBNhXbPJQZar07gSBcBB-BLgKctPccNfXmUJxlLAd1U7or26M8I5ldmdOMfKxf5RV_nkAEwUu_O-GG_zlu5dVPk"}},"type":"DEPLOY","releaseTime":"2026-11-16T17:59:55.557Z","releaseUser":{"email":"balaselvi0927@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a-/ALV-UjWIDndb7rqesqFvGaD1HICNtE7aV-ga4tDGnJk7xfySXUUrI8ZCPvpN4KwBTKxfIDxPH08CsoI8zGtQJ6FSGu5yG7tjQROabZnPABBrireK16KDiFnmn0KJ-Wdj5Vdm8IWsxsVyAkNoE0rzwWKVfy1z6kQotXZAWNRhEvACv0L4rXA2jT0pdXGdu2Lam3j9ikLbs8lW7MN3AO5HXjvumsuR471IgS_MaH15CyKlBg10AYrC2C1OWgzSl15TzGDBxixmGaIgqOxurPJPveQmTeDTA-51CRSZtnO2JRZDrTSVcW_KZV3aEkXxE_Qrojh4LvGd5EdpO3fEHcY8WpomJsD9Ham7mo3cnFpsy2QTsenth-t9p-pzirV_fPS8y3uN3gu3tl6TWtf_nqf2mG1WstRndJTCieXta6mPxuMrpBWPmh0p5fYZ6k3uSbcFHM9JsW0-G7A1owx7QfrLTDkpJrdvI480_hgtopBRLplbbxiY686cOoyMmtw3gWHvFpdW4a3MTNWnOkGPa9R2DWjCMT3eO_X_yuKDtcyKDc6I6mybkgR9M9BJeqzTDkz-TLyDUBVGPL8nD1JHU59FU6e4Gdgvvh4aNrAzdoCB_SZRLhO2cogYJeNMqvvRNqa93WzR0RKDzH6cdNS7cN6rrwUOV1rPvA_9OHaEaE4oD8KhWCar04Ffffo2gUlCpqLmuwjDdmVObrk0eiIBEyzDqbS-XC13vMqpsOm3KCWqhlR1VW_MExtpSv3uT5Pj6ZiMssGA12ALkgIioEnL5fHubEOKul15ixJxAxANhef-dRLZo5CM5movmCkb7IXUy1RIOnROSh8XNsL9ibTVYi3N6LOa-fq3FQA2qcI1NcG1ro8lS95fV6qnlLQP3ihx_qL0_9BZDwTkNe1_fFf-MLxi3PN7tE18wH5HBpFYKffHEJsb8i6_qasonSYvORku8YlezWUAdI6e2vFlmF01O6VgCqislhg-4Tux83tOSa_RWBNhXbPJQZar07gSBcBB-BLgKctPccNfXmUJxlLAd1U7or26M8I5ldmdOMfKxf5RV_nkAEwUu_O-GG_zlu5dVPk"}}
+[info] +  hosting[thangaselvi-portfolio]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/thangaselvi-portfolio/overview
+[info] Hosting URL: https://thangaselvi-portfolio.web.app
+[debug] [2026-11-16T18:00:10.982Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\Selvi\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:299:49)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+[error] 
+[error] Error: An unexpected error has occurred.

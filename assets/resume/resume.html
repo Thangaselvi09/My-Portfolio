@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Thangaselvi T.A | Full Stack Developer</title>
+  <link rel="icon" type="image/png" href="../../favicon.png?v=2">
+  <link rel="shortcut icon" href="../../favicon.ico?v=2" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0284c7;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f1f5f9;
+      color: var(--text);
+      line-height: 1.5;
+      padding: 30px 15px;
+    }
+    .page-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--bg);
+      padding: 40px 45px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+    .no-print-bar {
+      max-width: 850px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f172a;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 600;
+    }
+    .btn-primary:hover {
+      background: #0284c7;
+      color: white;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #475569;
+      color: #e2e8f0;
+    }
+    .btn-outline:hover {
+      background: #1e293b;
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #0f172a;
+    }
+    .subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0369a1;
+      margin: 4px 0 8px;
+    }
+    .contact-line {
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .contact-line a {
+      color: #0369a1;
+      text-decoration: none;
+    }
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #0f172a;
+      border-bottom: 1.5px solid #cbd5e1;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+    p, li {
+      font-size: 13px;
+      color: #334155;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .job-title {
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .job-company {
+      font-weight: 600;
+      color: #1e293b;
+    }
+    .job-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+    .job-dates {
+      color: #64748b;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .project-item {
+      margin-bottom: 8px;
+    }
+    .project-header {
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .skills-category {
+      margin-bottom: 6px;
+    }
+    .skills-label {
+      font-weight: 600;
+      color: #0f172a;
+    }
+    @media print {
+      body {
+        background: transparent;
+        padding: 0;
+      }
+      .no-print-bar {
+        display: none !important;
+      }
+      .page-container {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="no-print-bar">
+    <div>
+      <strong>Thangaselvi T.A — Official Resume</strong>
+      <span style="opacity: 0.7; font-size: 13px; margin-left: 8px;">(Updated 2026)</span>
+    </div>
+    <div style="display: flex; gap: 10px;">
+      <a href="../../index.html" class="btn btn-outline">← Back to Portfolio</a>
+      <button onclick="window.print()" class="btn btn-primary">🖨️ Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <div class="page-container">
+    <header>
+      <h1>THANGASELVI T.A</h1>
+      <div class="subtitle">Full Stack Developer | Java | React.js | REST APIs | Microservices | PostgreSQL</div>
+      <div class="contact-line">
+        <span>balaselvi0927@gmail.com</span> |
+        <span>+91 6382269958</span> |
+        <span>Tamil Nadu, India</span> |
+        <a href="https://linkedin.com/in/thangaselvi-t-a-656667236" target="_blank">linkedin.com/in/thangaselvi-t-a</a> |
+        <a href="https://github.com/Selvi0927" target="_blank">github.com/Selvi0927</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Full Stack Developer with 2 years of hands-on experience building production web applications with React.js, TypeScript, Node.js, Python and Java, backed by RESTful APIs (JSON) and SQL databases. Delivered an HRMS, a project management tool, a billing system, an inventory management system and an employee management platform, covering backend design, API development, database design, role-based access control and deployment. Strong in OOP, Git-based workflows, code reviews, debugging and Agile delivery. Experienced with AI-assisted development tools (GitHub Copilot, Cursor, Claude) and currently learning Docker and Spring-based microservice development.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-category"><span class="skills-label">• Backend:</span> Java (Core Java, OOP), Node.js, Python, NestJS, RESTful API design and integration (JSON), authentication and authorization, Role-Based Access Control (RBAC), WebSockets, Prisma ORM</div>
+      <div class="skills-category"><span class="skills-label">• Frontend:</span> React.js, TypeScript, JavaScript (ES6+), Next.js, HTML5, CSS3, Tailwind CSS, responsive UI design</div>
+      <div class="skills-category"><span class="skills-label">• Databases:</span> PostgreSQL, MySQL, SQL (schema design, queries, indexing basics), MongoDB, Firebase Firestore</div>
+      <div class="skills-category"><span class="skills-label">• Tools & Practices:</span> Git/GitHub (branching, pull requests, code reviews), Postman, Agile/SDLC, task tracking (built a Jira-style tool), technical documentation, Nginx and Apache (familiar)</div>
+      <div class="skills-category"><span class="skills-label">• AI-Assisted Development:</span> GitHub Copilot, Cursor, Claude, ChatGPT, Gemini</div>
+      <div class="skills-category"><span class="skills-label">• Currently Learning:</span> Docker, Spring Boot and microservices, Django, SharePoint Framework, Microsoft Graph API</div>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="job-meta">
+        <div><span class="job-title">Software Engineer (Full Stack)</span> — <span class="job-company">NeuralSchema Infotech Private Limited, Ambasamudram, TN</span></div>
+        <div class="job-dates">Jan 2025 – Present</div>
+      </div>
+      <div class="job-meta">
+        <div><span class="job-title">Full Stack Developer Intern</span> — <span class="job-company">NeuralSchema Infotech Private Limited</span></div>
+        <div class="job-dates">Jul 2024 – Dec 2024</div>
+      </div>
+      <p style="margin-bottom: 8px; font-style: italic; color: #475569;">Joined as an intern working across the stack on internal tools and client projects; promoted to full-time Software Engineer after delivering production-ready projects.</p>
+      
+      <div class="project-item">
+        <div class="project-header">• One Neural – HRMS (Backend, Database, REST APIs, Deployment)</div>
+        <ul>
+          <li>Developed and maintained a scalable Human Resource Management System with multi-step approval workflows, RBAC access control, and zero-downtime production deployment.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="project-header">• Neural Space – Internal Project Management Tool (Python, PostgreSQL, React.js, TypeScript)</div>
+        <ul>
+          <li>Built the backend and relational PostgreSQL schema for an in-house Jira/ClickUp-style sprint and task management tool with React and TypeScript REST API integration.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="project-header">• Mall Billing and Management System (Node.js, Prisma ORM, PostgreSQL)</div>
+        <ul>
+          <li>Engineered end-to-end retail billing platform with dynamic pricing, tax calculations, invoice generation, transaction auditing, and Prisma query optimization.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="project-header">• Digitalendz – Employee and Project Management Platform (React.js, TypeScript)</div>
+        <ul>
+          <li>Delivered employee operations portal with granular Role-Based Access Control (RBAC) isolating admin and employee privileges, with responsive CRUD screens.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="project-header">• Inventory & Finance Systems (Backend, Database, REST APIs)</div>
+        <ul>
+          <li>Developed backend services and SQL schemas for warehouse stock tracking, product levels, purchase orders, and financial accounting modules.</li>
+        </ul>
+      </div>
+
+      <p style="margin-top: 6px; font-size: 12px; color: #64748b;">
+        <strong>Other projects:</strong> SVM DMS - Document Management System (NestJS backend, React frontend, MinIO object storage); Hyperloop trading dashboard (real-time market API integration, trade history, profit-loss visualization); Chit Fund Management Application (Node.js backend, auction logic, member transactions).
+      </p>
+    </section>
+
+    <section>
+      <h2>Internships</h2>
+      <div class="job-meta">
+        <div><span class="job-title">Java Intern</span> — <span class="job-company">Zoho Corporation Private Limited, India</span></div>
+        <div class="job-dates">Dec 2024 – Jan 2025</div>
+      </div>
+      <ul>
+        <li>Worked on Java-based modules, gaining experience in OOP, backend logic and enterprise-grade coding standards.</li>
+      </ul>
+
+      <div class="job-meta" style="margin-top: 8px;">
+        <div><span class="job-title">React JS Intern</span> — <span class="job-company">Digisalior, India</span></div>
+        <div class="job-dates">Jan 2024 – Feb 2024</div>
+      </div>
+      <ul>
+        <li>Built responsive UI components with React.js for client projects.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="job-meta">
+        <div><span class="job-title">M.Tech Information Technology</span> — <span class="job-company">PSN College of Engineering and Technology</span></div>
+        <div class="job-dates">Sep 2026 – Present (Expected May 2028)</div>
+      </div>
+      <div class="job-meta" style="margin-top: 6px;">
+        <div><span class="job-title">B.E. Computer Science and Engineering</span> — <span class="job-company">SCAD College of Engineering and Technology (Anna University)</span></div>
+        <div class="job-dates">Oct 2021 – Apr 2025</div>
+      </div>
+      <p style="font-size: 12px; color: #475569; margin-top: 2px;">
+        CGPA: 7.8 | <strong>Awarded Best Outstanding Student 2023-24</strong>
+      </p>
+      <ul style="margin-top: 4px; font-size: 12px;">
+        <li>Presented research paper: "AI and IoT in Modern Business"</li>
+        <li>Participated in Smart India Hackathon and MSME Health-Tech Remote Patient Monitoring competition</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications & Achievements</h2>
+      <ul>
+        <li><strong>NPTEL (Elite + Silver):</strong> Programming in Java</li>
+        <li><strong>NPTEL:</strong> The Joy of Computing Using Python</li>
+        <li><strong>Udemy:</strong> SQL for Beginners | <strong>Skill-Up:</strong> Introduction to AI</li>
+        <li><strong>Research Paper:</strong> Presented "AI and IoT in Modern Business"</li>
+        <li><strong>Hackathons:</strong> Participated in Smart India Hackathon and MSME Health-Tech Remote Patient Monitoring Competition</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p><strong>Tamil</strong> (Native) | <strong>English</strong> (Professional Working Proficiency)</p>
+    </section>
+  </div>
+
+</body>
+</html>
